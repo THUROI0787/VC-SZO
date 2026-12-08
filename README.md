@@ -8,7 +8,7 @@ Ruoyu Zhao · Yuting Chen · Jiaqi Wu · Luziwei Leng
 
 **Accepted at the NeurIPS 2026 Workshop on On-Device Intelligence (Poster)**
 
-<a href="#citation"><img src="https://img.shields.io/badge/Paper-Coming%20Soon-6f42c1?style=flat-square" alt="Paper coming soon"></a>
+<a href="2026_ODI_SNNTTAZO.pdf"><img src="https://img.shields.io/badge/Paper-PDF-6f42c1?style=flat-square" alt="Paper PDF"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-f2c744?style=flat-square" alt="MIT License"></a>
 <img src="https://img.shields.io/badge/Python-3.11%2B-3776ab?style=flat-square" alt="Python 3.11+">
 
@@ -82,7 +82,7 @@ See [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md) for the fixed protocol, method id
 
 ## Citation
 
-The camera-ready paper and proceedings citation are **coming soon**. Machine-readable author metadata is available in [`CITATION.cff`](CITATION.cff).
+Read the [paper (PDF)](2026_ODI_SNNTTAZO.pdf). Machine-readable author metadata is available in [`CITATION.cff`](CITATION.cff).
 
 ## License
 
